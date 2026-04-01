@@ -1,0 +1,16 @@
+namespace: useless
+name: ipoac
+version: 1.0.0
+description: Ansible collection to communicate with managed nodes through IPoAC
+authors:
+  - Daniel Nesvera <daninesvera@gmail.com>
+tags: [ipoac, pigeons, letters, rfc1149]
+license_file: LICENSE
+readme: README.md
+repository: https://github.com/nesvera/useless.ipoac
+homepage: https://github.com/nesvera/useless.ipoac
+issues: https://github.com/nesvera/useless.ipoac/issues
+build_ignore:
+- example
+- etc
+- requirements-dev.txt

@@ -1,0 +1,4 @@
+lost_city:
+  hosts:
+    station_alpha:
+      name: "Station alpha"

@@ -1,0 +1,8 @@
+---
+- name: Execute shell command on a managed node
+  connection: useless.ipoac.ipoac
+  hosts: station_alpha
+  gather_facts: no
+  tasks:
+    - name: Shell command
+      shell: uptime -p

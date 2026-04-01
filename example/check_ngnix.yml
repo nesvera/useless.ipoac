@@ -1,0 +1,10 @@
+---
+- name: Ensure nginx is running
+  connection: useless.ipoac.ipoac
+  hosts: station_alpha
+  gather_facts: no
+  tasks:
+    - name: Ensure nginx is enabled and running
+      service:
+        name: nginx
+        state: started

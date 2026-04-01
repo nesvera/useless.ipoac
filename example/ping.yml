@@ -1,0 +1,10 @@
+---
+- name: Ping managed node
+  connection: useless.ipoac.ipoac
+  hosts: station_alpha
+  gather_facts: no
+  tasks:
+    - name: Example from an Ansible Playbook
+      ansible.builtin.ping:
+
+
